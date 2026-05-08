@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Wifi - Solusi Internet Terintegrasi</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Solusi billing wifi profesional dengan manajemen Mikrotik untuk bisnis Anda. Cepat, aman, dan handal.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="fas fa-wifi me-2"></i>BILLING WIFI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portofolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                    <li class="nav-item"><button class="nav-link btn btn-outline-info ms-lg-3 px-4 py-2 text-info border-info" id="openServerBtn" style="border-radius: 20px;">Akses Server</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="mb-4">Solusi Manajemen Wifi Profesional</h1>
+                    <p class="mb-5">Optimalkan jaringan wifi Anda dengan sistem billing terintegrasi Mikrotik. Cepat, stabil, dan mudah dikelola untuk semua jenis bisnis.</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#contact" class="btn btn-primary-custom">Mulai Sekarang</a>
+                        <a href="#services" class="btn btn-outline-custom">Pelajari Lebih Lanjut</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <div class="container perspective-container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 floating-3d">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=1000" alt="Tentang Billing Wifi" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="section-title text-start">
+                        <h2 class="mb-4">Tentang Kami</h2>
+                    </div>
+                    <p>Billing Wifi adalah penyedia solusi infrastruktur jaringan terkemuka yang berfokus pada manajemen bandwidth dan sistem pembayaran wifi otomatis. Kami membantu pemilik bisnis hotspot, cafe, dan kos-kosan untuk mengelola jaringan mereka secara profesional.</p>
+                    <p>Dengan pengalaman bertahun-tahun dalam integrasi Mikrotik, kami menjamin kualitas koneksi yang stabil dan sistem billing yang transparan bagi pengguna Anda.</p>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                <span>Expert Team</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                <span>24/7 Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Layanan Kami</h2>
+                <p class="text-muted">Pilihan paket terbaik untuk kebutuhan bisnis wifi Anda</p>
+            </div>
+            <div class="row g-4 perspective-container">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 tilt-3d">
+                        <div class="icon-box">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>Instalasi Hotspot</h3>
+                        <p>Pemasangan infrastruktur wifi lengkap dari access point hingga kabel backbone untuk jangkauan luas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 tilt-3d">
+                        <div class="icon-box">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3>Sistem Billing</h3>
+                        <p>Manajemen voucher wifi, limitasi bandwidth, dan laporan pendapatan real-time dalam satu dashboard.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 tilt-3d">
+                        <div class="icon-box">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Keamanan Jaringan</h3>
+                        <p>Proteksi jaringan dari pengguna ilegal dan pembatasan akses situs berbahaya untuk keamanan data.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mikrotik Integration Section -->
+    <section class="mikrotik-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Integrasi Mikrotik Enterprise</h2>
+                    <p class="mb-4">Kami menggunakan teknologi Mikrotik untuk memastikan kontrol penuh atas jaringan Anda. Berikut adalah fitur unggulan kami:</p>
+                    <div class="feature-item">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h4>Bandwidth Management</h4>
+                            <p>Pembagian kecepatan yang adil antar pengguna menggunakan Queue Tree/Simple Queue.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-user-lock"></i>
+                        <div>
+                            <h4>Captive Portal</h4>
+                            <p>Halaman login kustom yang profesional untuk meningkatkan branding bisnis Anda.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-server"></i>
+                        <div>
+                            <h4>Radius Server</h4>
+                            <p>Penyimpanan data pengguna yang aman dan terpusat untuk skala jaringan besar.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white rounded-4 shadow text-dark">
+                        <h4 class="mb-4 text-center">Contoh Langganan Wifi</h4>
+                        <div class="list-group">
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="mb-0">Paket Pelajar (2Mbps)</h6>
+                                    <small class="text-muted">Durasi 12 Jam</small>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">Rp 2.000</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="mb-0">Paket Gamer (5Mbps)</h6>
+                                    <small class="text-muted">Durasi 24 Jam</small>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">Rp 5.000</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="mb-0">Paket Unlimited (10Mbps)</h6>
+                                    <small class="text-muted">Durasi 30 Hari</small>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">Rp 150.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portofolio</h2>
+                <p class="text-muted">Proyek yang telah kami selesaikan dengan sukses</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800" alt="Work 1" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?auto=format&fit=crop&q=80&w=800" alt="Work 2" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8b?auto=format&fit=crop&q=80&w=800" alt="Work 3" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card p-5">
+                        <div class="section-title">
+                            <h2>Hubungi Kami</h2>
+                            <p>Siap untuk meningkatkan performa wifi Anda?</p>
+                        </div>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Nama Lengkap</label>
+                                    <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="nama@email.com" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Subjek</label>
+                                <input type="text" class="form-control" placeholder="Kebutuhan Anda" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label">Pesan</label>
+                                <textarea class="form-control" rows="5" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4">BILLING WIFI</h5>
+                    <p class="text-muted">Penyedia solusi manajemen hotspot dan billing wifi otomatis terbaik untuk bisnis Anda.</p>
+                </div>
+                <div class="col-lg-2 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4">Link Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">Beranda</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none">Tentang Kami</a></li>
+                        <li><a href="#services" class="text-muted text-decoration-none">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4">Kontak</h5>
+                    <p class="text-muted mb-1"><i class="fas fa-map-marker-alt me-2"></i>Jl. Internet No. 123, Jakarta</p>
+                    <p class="text-muted mb-1"><i class="fas fa-phone me-2"></i>+62 812 3456 7890</p>
+                    <p class="text-muted"><i class="fas fa-envelope me-2"></i>info@billingwifi.com</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Ikuti Kami</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 opacity-25">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2026 Billing Wifi. Seluruh Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay for Server Access -->
+    <div class="modal-overlay" id="serverModal">
+        <div class="position-relative">
+            <!-- Star Decoration -->
+            <div class="star-decoration">
+                <i class="fas fa-star"></i>
+            </div>
+            
+            <!-- Window Frame -->
+            <div class="retro-window shadow-lg">
+                <div class="window-header">
+                    <span class="window-title">server_access</span>
+                    <span class="close-modal" id="closeServerModal">[x]</span>
+                </div>
+                
+                <div class="window-content">
+                    <div class="notice-box">
+                        <p>
+                            Connecting to Mikrotik Server...<br>
+                            Please enter your credentials below. :)
+                        </p>
+                    </div>
+
+                    <form id="modalLoginForm">
+                        <div>
+                            <label class="retro-label">CONNECT TO</label>
+                            <input type="text" class="retro-input" placeholder="192.168.88.1" required>
+                        </div>
+                        <div>
+                            <label class="retro-label">LOGIN</label>
+                            <input type="text" class="retro-input" placeholder="admin" required>
+                        </div>
+                        <div>
+                            <label class="retro-label">PASSWORD</label>
+                            <input type="password" class="retro-input" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn-retro-connect">CONNECT</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
